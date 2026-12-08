@@ -27,10 +27,18 @@ app.post("/contato",(req,res) => {
     
     // 8 - Envia uma resposta de volta para o navegador
     res.send("Mensagem recebida com sucesso!");
-    }); 
+    });
+    
+app.post("/cadastro",(req,res) => {
+
+})    
+
+app.post("/login",(req,res) => {
+    
+})  
 
     // 9 - Inicia o servidor na porta 3000
     // Depois disso, o servidor fica "ouvindo" por novas mensagens
     app.listen(3000, ()=>{
         console.log("Sevidor rodando em http://localhost:3000");
-    });
+    }); 
