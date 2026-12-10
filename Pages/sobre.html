@@ -1,63 +1,72 @@
-<!DOCTYPE html> <!-- Document type -->
-<html lang="pt-BR"> <!-- Start and language selection -->
-    <head> <!-- Cérebro/Cabeça do site - CONFIGURAÇÕES E METADADOS -->
-        <meta charset="UTF-8"> <!-- Configura o site nos padrões ABNT -->
-        <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsividade para dispositivos móveis -->
-        <title>EduTech - Formação em Tecnologia</title>
-        <link rel="stylesheet" href="../CSS/style.css">
+<!DOCTYPE html> <!-- Específica o Tipo de Documento - HTML 5 -->
+<html lang="pt-BR">
+    <head> <!-- CABEÇA DO SITE - CONFIGURAÇÕES E METADADOS-->
+       <title>Sobre - EduTech</title> <!--Título que aparece na aba do navegador-->
+        <meta charset="UTF-8"> <!--Permite acentos, cedilha e caracteres especiais-->
+        <meta name="viewport" content="width=device-width,initial-scale=1.0"> <!--Adapta o site para o tamanho da tela do dispositivo móvel -->
+        <meta name="description" content="Conheça os cursos da EduTech"> <!--Pequena descrição do site para Navegadores e Compartilhamento-->
         <style>
-
-            .sobre {
-                padding: 30px 20px
+            .sobre{
+                padding: 30px 20px;
+                text-align: center;
             }
-
-            .valores-lista {
-                list-style-type: none;
+            .valores-lista{
+                list-style: none;
                 padding: 0;
-                text-align: center;
-            }
-
-            .sobre p {
-                text-align: center;
             }
         </style>
+        <link rel="stylesheet" href="../CSS/style.css"> <!--Linka o código HTML com a página do CSS-->
     </head>
-    <body> <!-- CORPO DO SITE - CONTEÚDO VISÍVEL -->
-        
-        <header> <!-- CABEÇALHO DO CORPO DO SITE-->
-            <div>
-                <a href="../index.html" class="logo">Edu<span>Tech</span></a>
-            </div>                
-            <nav>
-                <a href="../index.html">Início</a>
-                <a href="sobre.html">Sobre</a>
-                <a href="cursos.html">Cursos</a>
-                <a href="contato.html">Contato</a>
-            </nav>
+
+    <body> <!-- CORPO DO SITE - CONTEÚDO VISÍVEL PARA TODOS-->
+
+        <header> <!-- CABEÇALHO DO CORPO DO SITE -->
+                <div>
+                    <a href="index.html" class="logo" >Edu<span>Tech</span></a>
+                </div>
+                <nav class="menu">
+                    <a href="../index.html">Início</a>
+                    <a href="sobre.html" class="ativo">Sobre</a>
+                    <a href="cursos.html">Cursos</a>
+                    <a href="contato.html">Contato</a>
+                </nav>
+         
         </header>
-        
+
         <!-- CONTEÚDO DA PÁGINA DO SITE -->
         <main>
-            <section class="sobre">
-                <h2>Sobre a EduTech</h2>
-                <p>A EduTech é uma escola focada em formação prática.</p>
+            <!-- Seção Principal da Página Sobre -->
+              <section class="sobre">
+                    <!-- Título da Página -->
+                     <h2>Sobre a EduTech</h2>
+                    
+                     <!-- Texto falando sobre a empresa -->
+                     <p>A EduTech é uma escola de tecnologia focada em formação prática</p>
+                     
+                     <!-- Subtítulo: Missão da empresa -->
+                     <h3>Nossa Missão</h3>
+                     <p>Transformar vidas por meio da educação tecnológica</p>
 
-                <h3>Nossa Missão</h3>
-                <p>Transformar vidas por meio da educação tecnológica.</p>
-
-                <h3>Nossos Valores</h3>
-                <ul class="valores-lista">
-                    <li>Inovação</li>
-                    <li>Transparência</li>
-                    <li>Compromisso</li>
-                </ul>
-            </section>
+                     <!-- Subtítulo: Valores da empresa -->
+                     <h3>Nossos Valores</h3>
+                     
+                     <!-- Lista de valores -->
+                     <ul class="valores-lista">
+                        <li>Compromisso</li>
+                        <li>Inovação</li>
+                        <li>Transparência</li>
+                     </ul>
+              </section>
+            
         </main>
-        <!-- --------------------------- -->
 
-        <footer> <!-- RODAPÉ DO CORPO DOSITE -->
-            <p>©2026 EduTech. Todos os direitos reservados.</p>
-            <p><a href="contato.html">Entre em contato conosco</a></p>
+        <!-- -------------------------- -->
+
+        <footer> <!-- RODAPÉ DO CORPO DO SITE -->
+            <p>2026 EduTech. Todos direitos reservados</p>
+            <p><a href="contato.html">Entre em contato</a></p>
         </footer>
+
     </body>
+
 </html>
