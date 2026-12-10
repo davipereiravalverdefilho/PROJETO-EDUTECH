@@ -1,12 +1,12 @@
 const formCadastro = document.getElementById("formCadastro");
-
+const mensagem = document.getElementById("mensagemCadastro")
 // Cria uma variável para receber a URL da Requisição API
 const API_URL = "http://localhost:3000";
 // use localhost para desenvolvimento local
 // use o link do Render para produção / quando publicar o site
 
 if(formCadastro){
-    formCadastro.addEventListener("submit", function(evento){
+    formCadastro.addEventListener("submit", async function(evento){
         evento.preventDefault() // evita que o form atualize a pagina
 
         const nome = document.getElementById("nomeCadastro").value;
@@ -28,30 +28,30 @@ if(formCadastro){
             mensagem.textContent = "As senhas não são iguais"
             return
         }
-    })
 
-    try{
-        //Enviar os dados para o servidor
-        const resposta = fetch(`${API_URL}/cadastro`, {
-            method: "POST",
-            headers: {"Content-Type":"application/json"},
-            body: JSON.stringify({nome,email,senha})
-        });
+        try{
+            //Enviar os dados para o servidor
+            const resposta = fetch(`${API_URL}/cadastro`, {
+                method: "POST",
+                headers: {"Content-Type":"application/json"},
+                body: JSON.stringify({nome,email,senha})
+            });
 
-        // Lê a resposta como objeto JS
-        const dados = resposta.json();
+            // Lê a resposta como objeto JS
+            const dados = await resposta.json();
 
-        //Exibe mensagem de sucesso JS
-        mensagem.textContent = dados.mensagem || dados.erro
-        
-        // 200 - 299 = sucesso > limpa o form
-        if(resposta.ok){
-            formCadastro.reset()
+            //Exibe mensagem de sucesso JS
+            mensagem.textContent = dados.mensagem || dados.erro
+            
+            // 200 - 299 = sucesso > limpa o form
+            if(resposta.ok){
+                formCadastro.reset()
+            }
+
+        } catch(erro){
+            mensagem.textContent = erro
         }
-
-    } catch(erro){
-        mensagem.textContent = erro
-    }
+    })
 }
 
 
@@ -73,8 +73,8 @@ if(formLogin){
             mensagem.textContent = "Preencha e-mail e senha"
             return
          }
-    })
-}
+    
+
 
         try{
             // Envia dados para o servidor via Servidor
@@ -99,3 +99,5 @@ if(formLogin){
             console.log(erro); // Aparece no termminal para o DEV
             mensagem.textContnent = "Erro ao conectar com o servidor" // Aparece no parágrafo para o usuário
         }
+    })
+}
